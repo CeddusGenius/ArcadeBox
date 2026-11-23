@@ -1,4 +1,4 @@
-# GUIDE MAÎTRE D'INSTALLATION, D'OPTIMISATION ET DE SÉCURISATION — ARCADEBOX 15 KHZ
+# GUIDE D'INSTALLATION, D'OPTIMISATION ET DE SÉCURISATION — ARCADEBOX
 
 * **Système :** Windows 10 IoT Enterprise LTSC 2021 x64 (Build 21H2 — Support jusqu'en 2032)
 * **Matériel cible :** PC dédiés (8 Go ou 16 Go de RAM), carte graphique ATI (CRT Emudriver 15 kHz), émulation jusqu'à la Wii et jeux PC standalone
