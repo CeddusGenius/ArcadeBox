@@ -2,31 +2,64 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ArcadeBox 15kHz Project by CeddusGenius</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <h1>Bienvenue sur ArcadeBox 15kHz Project by CeddusGenius</h1>
-    <p>ArcadeBox 15kHz est un concept permettant de transformer un PC en borne arcade CRT 15 kHz sous Windows 10. Le projet repose sur une configuration minimale, optimisée pour l’émulation et l’expérience arcade authentique.</p>
+    <h1>ArcadeBox 15kHz Project by CeddusGenius</h1>
+    <p>Transformez un PC équipé d'une carte graphique ATI en véritable <strong>borne arcade CRT 15 kHz</strong> sous <strong>Windows 10 IoT Enterprise LTSC 2021 x64</strong> — une architecture minimaliste, portable et sécurisée pensée pour une expérience arcade authentique.</p>
   </header>
 
   <main>
-    <section>
-      <h2>Documentation</h2>
-      <p>Consultez le <a href="README.md">README</a> pour plus de détails.</p>
+    <section id="concept">
+      <h2>Le Concept &amp; Architecture Système</h2>
+      <ul>
+        <li><strong>Signal vidéo 15 kHz natif :</strong> Pilotes <em>CRT Emudriver &amp; CRT Tools 2.0</em> pour affichage pixel-perfect en 240p / 288p et super-résolutions sur téléviseur ou moniteur CRT.</li>
+        <li><strong>Système optimisé &amp; pérenne :</strong> Windows 10 IoT Enterprise LTSC 2021 (support jusqu'en 2032) allégé (partition système <code>C:</code> de 30 Go, télémétrie et hibernation désactivées).</li>
+        <li><strong>100 % Portable sur <code>D:\ArcadeBox\</code> :</strong> Séparation stricte entre le système et les données (émulateurs, ROMs, médias, profils utilisateur redirigés sur <code>D:\user\</code>).</li>
+        <li><strong>Sécurité &amp; Double Compte :</strong> Compte <strong>Admin</strong> protégé pour la maintenance et compte standard <strong>ArcadeBox</strong> en autologin pour les joueurs, filtré par <em>Malwarebytes Windows Firewall Control (WFC)</em>.</li>
+        <li><strong>Administration à distance 15 kHz :</strong> Accès sécurisé via serveur <em>OpenSSH</em> natif, prise en main <em>UltraVNC</em> tunnellisée sans perte de synchro et transfert rapide via <em>Xlight FTPS</em>.</li>
+      </ul>
     </section>
 
-    <section>
-      <h2>Téléchargements</h2>
+    <section id="logiciels">
+      <h2>Écosystème Logiciel</h2>
       <ul>
-        <li><a href="https://github.com/ceddus/arcadebox/releases/download/v1.0/arcadebox.zip">ArcadeBox v1.0</a></li>
+        <li><strong>Frontend :</strong> <a href="https://github.com" target="_blank" rel="noopener">Pegasus-FE (Édition CRT 15 kHz)</a> avec interface et thème <a href="https://github.com" target="_blank" rel="noopener">pegasus-theme-grid</a> adaptés au 240p/288p.</li>
+        <li><strong>Émulation :</strong> RetroArch et GroovyMAME (jusqu'à la Wii et jeux PC standalone).</li>
+        <li><strong>Menu Système :</strong> Shell minimaliste développé en <em>AutoHotKey v2</em> remplaçant l'explorateur Windows.</li>
+        <li><strong>Sécurité &amp; Réseau :</strong> Malwarebytes WFC, OpenSSH, UltraVNC Portable et Xlight FTP Server (FTPS).</li>
       </ul>
+    </section>
+
+    <section id="documentation">
+      <h2>Documentation &amp; Guide d'Installation</h2>
+      <p>Toutes les étapes détaillées — du partitionnement NTFS aux scripts <code>.bat</code> modulaires, en passant par le durcissement Windows et la configuration SSH/FTPS — sont disponibles dans le dépôt officiel :</p>
+      <ul>
+        <li><a href="https://github.com/CeddusGenius/ArcadeBox/blob/main/README.md" target="_blank" rel="noopener">Présentation générale du projet (README.md)</a></li>
+        <li><a href="https://github.com/CeddusGenius/ArcadeBox/blob/main/GUIDE_INSTALLATION_ARCADEBOX.md" target="_blank" rel="noopener">Guide complet d'installation, d'optimisation et de sécurisation (6 parties)</a></li>
+      </ul>
+    </section>
+
+    <section id="telechargements">
+      <h2>Téléchargements &amp; Dépôts</h2>
+      <ul>
+        <li><a href="https://github.com/CeddusGenius/ArcadeBox" target="_blank" rel="noopener">Dépôt principal ArcadeBox (Guides &amp; Scripts)</a></li>
+        <li><a href="https://github.com/releases" target="_blank" rel="noopener">Pegasus-FE Windows x64 — Édition CRT 15 kHz (Releases)</a></li>
+        <li><a href="https://github.com" target="_blank" rel="noopener">Thème Pegasus Grid adapté 240p / 288p</a></li>
+      </ul>
+    </section>
+
+    <section id="licence">
+      <h2>Licences</h2>
+      <p>Le <strong>code source et les scripts</strong> (.bat, .ps1, AutoHotKey) sont distribués sous licence <strong>GNU GPL v3</strong>. La <strong>documentation et les guides</strong> sont publiés sous licence <strong>Creative Commons BY-NC-SA 4.0</strong> (usage non commercial).</p>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2025 ArcadeBox - Projet open source</p>
+    <p>&copy; 2026 ArcadeBox 15kHz Project by CeddusGenius — Projet open source</p>
   </footer>
 </body>
 </html>
